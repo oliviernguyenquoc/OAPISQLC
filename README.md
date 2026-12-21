@@ -200,7 +200,7 @@ We welcome contributions from the community.
 
 ## License
 
-This project is licensed under the [MIT License](). See the LICENSE file for details.
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). See the LICENSE file for details.
 
 ## Contact
 
